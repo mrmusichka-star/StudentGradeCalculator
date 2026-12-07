@@ -10,8 +10,8 @@ name = ""
 age = 0
 grade = 0.0
 while True:
-    a = int(input("Выберите действие (1-5): "))
-    if a == 1:
+    action = int(input("Выберите действие (1-5): "))
+    if action == 1:
         name = input("Введите имя студента: ")
         age = int(input("Введите возраст студента: "))
         if name != " " and 0 < age < 100:
@@ -20,7 +20,7 @@ while True:
         else:
             print("Ошибка: имя не должно быть пустым, а возраст должен быть от 1 до 99.")
 
-    if a == 2:
+    if action == 2:
         if isSucced:
             grade = float(input("Введите оценку студента: "))
             if 0 <= grade <= 100:
@@ -30,7 +30,7 @@ while True:
                 print("Ошибка: оценка должна быть от 0 до 100.")
         else:
             print("Ошибка: сначала введите данные студента.")
-    if a == 3:
+    if action == 3:
         if isSucced:
             if grades:
                 print(f"Все оценки студента {name}:")
@@ -40,7 +40,7 @@ while True:
                 print("Оценки отсутствуют.")
         else:
             print("Ошибка: сначала введите данные студента.")
-    if a == 4:
+    if action == 4:
         if isSucced:
             if grades:
                 average = sum(grades) / len(grades)
@@ -49,6 +49,6 @@ while True:
                 print("Ошибка: оценки отсутствуют.")
         else:
             print("Ошибка: сначала введите данные студента.")
-    if a == 5:
+    if action == 5:
         print("Выход из программы.")
         break #Либо exit()
